@@ -1,0 +1,10 @@
+{
+  "name": "unifiles-carrot18plus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --max-old-space-size=128 test.js",
+    "check": "node --check carrot18plus.js"
+  }
+}

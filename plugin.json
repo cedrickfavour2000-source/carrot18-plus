@@ -1,0 +1,11 @@
+{
+  "id": "carrot18plus",
+  "name": "Carrot 18+",
+  "version": "1.0.0",
+  "apiVersion": 3,
+  "capabilities": ["http"],
+  "httpHosts": ["www.xnxx.com", "r.jina.ai"],
+  "playbackHosts": ["*.xnxx-cdn.com", "*.xnxx.com"],
+  "mediaCapabilities": {"audio": false, "video": true, "search": true, "downloads": true, "related": true, "details": true, "qualitySelection": true},
+  "artworkHosts": ["*.xnxx-cdn.com", "*.xnxx.com"]
+}
